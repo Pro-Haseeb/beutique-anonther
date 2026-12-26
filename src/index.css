@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rose-primary: #B76E79;
+  --color-rose-primary-dark: #9B5661;
+  --color-rose-soft: #F5E1E6;
+  --color-ivory: #FFFCF7;
+  --color-ivory-muted: #F7F1E8;
+  --color-champagne: #D4AF78;
+  --color-champagne-soft: #EDE2CF;
+  --color-charcoal: #292929;
+  --color-charcoal-muted: #595552;
+  --color-border-warm: #E8DFD5;
+
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FFFCF7;
+    color: #292929;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #B76E79;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-soft {
+  box-shadow: 0 2px 12px rgba(41, 41, 41, 0.045), 0 1px 3px rgba(41, 41, 41, 0.03);
+}
+
+.shadow-soft-lg {
+  box-shadow: 0 12px 32px rgba(41, 41, 41, 0.07), 0 2px 6px rgba(41, 41, 41, 0.03);
+}
+
+.transition-smooth {
+  transition-property: color, background-color, border-color, opacity, transform, box-shadow;
+  transition-duration: 180ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}

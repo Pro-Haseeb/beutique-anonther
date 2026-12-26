@@ -1,0 +1,6 @@
+{
+  "name": "Beautique",
+  "description": "Beautique — Your Beauty, Your Way. Full-stack AI-powered salon booking and management system with real-time availability, automatic staff assignment, double-booking prevention, mini CRM, and OpenRouter AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
